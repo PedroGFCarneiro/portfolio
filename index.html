@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Pedro Gabriel: um hobby de aprender de tudo — treino, música, esportes, espiritualidade e mente aberta.">
+  <meta name="theme-color" content="#2347e0">
+  <title>Pedro Gabriel | Aprender é o meu hobby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="logo" aria-label="Pedro Gabriel, início">PG<span>.</span></a>
+
+      <nav id="menu" class="menu" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#areas">Áreas</a>
+        <a href="#metodo">Método</a>
+        <a href="#progresso">Progresso</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#metas">Metas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="tema-btn" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">🌙</button>
+        <button id="menu-btn" class="icon-btn menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Portfólio · Front-end</p>
+          <h1>Oi, eu sou o <span class="hl">Pedro Gabriel</span>.</h1>
+          <p class="lead">Meu hobby é aprender. Treino, música, esportes e espiritualidade: eu quero conhecer tudo isso de perto, passar da média e continuar curioso.</p>
+          <blockquote class="frase">
+            “Conhecimento é poder e discutir com burro é perda de tempo.”
+          </blockquote>
+          <div class="hero-btns">
+            <a href="#areas" class="btn btn-primary">Ver o que eu aprendo</a>
+            <a href="#contato" class="btn btn-ghost">Falar comigo</a>
+          </div>
+        </div>
+
+        <figure class="hero-photo">
+          <img src="img/espelho.jpg" alt="Pedro Gabriel tirando uma selfie no espelho de uma academia" width="687" height="912">
+          <figcaption class="badge">
+            <strong id="contador-dias">0</strong>
+            <span>dias de treino contados aqui</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Sobre mim</p>
+          <h2>Testar para saber o que é bom pra mim</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="reveal">
+            <p>Desde pequeno, as coisas mais aleatórias aconteceram comigo. Isso me fez pensar: <em>“será que eu devo testar tudo o que esse mundo tem a oferecer?”</em> (exceto drogas que me matem, é claro).</p>
+            <p>Acho que existem pessoas que aprendem com a experiência dos outros, mas aprender na pele o que é bom e o que é ruim pra mim é o melhor jeito de aquilo ficar marcado na cabeça.</p>
+            <p>Também acredito que, ao aprender algo, vale aprender <strong>mais do que a média</strong>. Assim você fala do assunto com propriedade e entende o que cada coisa representa em seu contexto.</p>
+          </div>
+
+          <ul class="principles reveal">
+            <li><span class="num">01</span><div><h3>Sair da bolha</h3><p>Cada atividade ensina algo diferente. Não se limitar é o ponto.</p></div></li>
+            <li><span class="num">02</span><div><h3>Mente aberta, caráter firme</h3><p>Ouvir tudo, mas saber o que é má-fé. E trocar de opinião por uma mais madura.</p></div></li>
+            <li><span class="num">03</span><div><h3>Não ser medíocre, sem se matar</h3><p>Ser melhor que a maioria, mas ter tempo pra ser bom em outras coisas.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ÁREAS (geradas em JS) ============ -->
+    <section id="areas" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">O que eu aprendo</p>
+          <h2>Cinco frentes, uma curiosidade</h2>
+        </header>
+
+        <div id="filtros" class="filtros reveal" role="group" aria-label="Filtrar áreas"></div>
+        <div id="areas-grid" class="cards"></div>
+      </div>
+    </section>
+
+    <!-- ============ MÉTODO ============ -->
+    <section id="metodo" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Meu método</p>
+          <h2>É só querer. A vontade faz o resto.</h2>
+          <p class="sub">Quando você quer de verdade, você faz tudo isso sem precisar de cobrança:</p>
+        </header>
+
+        <ol class="steps">
+          <li class="reveal"><span>1</span><h3>Pesquisa</h3><p>Vai atrás de entender como a coisa funciona.</p></li>
+          <li class="reveal"><span>2</span><h3>Consome</h3><p>Vídeos, livros, aulas, conversas.</p></li>
+          <li class="reveal"><span>3</span><h3>Pratica</h3><p>Coloca o corpo e a mente em ação.</p></li>
+          <li class="reveal"><span>4</span><h3>Conversa</h3><p>Troca com quem sabe, e com quem sabe mais.</p></li>
+          <li class="reveal"><span>5</span><h3>Cria</h3><p>Faz coisas sobre o assunto e se aprimora.</p></li>
+        </ol>
+
+        <aside class="callout reveal">
+          <h3>💡 O pior bloqueio é a frase “isso não é pra mim”</h3>
+          <p>Em algum momento vai bater a vontade de desistir. Mas, quando você diz que não é bom naquilo, assume um compromisso com o subconsciente de que não é capaz, e passa a ter raiva e dificuldade de tudo relacionado. Por isso eu digo: <strong>“eu consigo, sou bom, ou vou ser o foda.”</strong></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PROGRESSO ============ -->
+    <section id="progresso" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Onde estou</p>
+          <h2>Passar da metade, sem virar o abismo do profissional</h2>
+          <p class="sub">Em cada área eu vou até depois da metade do caminho. Você começa, acha que é bom e descobre o abismo até o profissional. Os níveis abaixo são uma estimativa minha. Clique em uma barra para ver o que marca cada fase.</p>
+        </header>
+
+        <div id="barras" class="barras"></div>
+
+        <div class="marcos reveal">
+          <h3>Como eu sei que passei de novato?</h3>
+          <ul>
+            <li><strong>Esportes:</strong> quando alguém diz <em>“joga muito!”</em>.</li>
+            <li><strong>Academia:</strong> quando eu “zero” as máquinas.</li>
+            <li><strong>Vida:</strong> quando sei diferenciar o que é excesso do que é suficiente.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ESPIRITUALIDADE ============ -->
+    <section id="espirito" class="section">
+      <div class="container narrow">
+        <header class="section-head reveal">
+          <p class="eyebrow">Espiritualidade</p>
+          <h2>Cuidar do lado espiritual, com a mente aberta</h2>
+        </header>
+        <div class="reveal prose">
+          <p>Cresci numa família espírita, e isso me deu liberdade para conhecer outras religiões. Não me identifiquei com nenhuma delas, mas sei que a gente precisa de uma orientação e de cuidar do lado espiritual.</p>
+          <p>Encontrei uma casa que consagra <strong>ayahuasca</strong>, uma medicina indígena com propriedades enteógenas. Pra mim ela ajuda a entender conceitos impostos psicologicamente e o porquê de certos pensamentos. É interessantíssimo para quem busca esclarecimento, evolução e discernimento mental e espiritual.</p>
+          <p class="nota">Este é um relato pessoal, não uma recomendação. Esse tipo de experiência deve acontecer apenas em contexto religioso ou ritual com orientação responsável, e cada pessoa precisa pesquisar bem as fontes e a legislação antes de decidir qualquer coisa.</p>
+          <p>Estudando psicologia e espiritualidade, percebo que amor próprio, compromissos e relações influenciam muito a personalidade e o jeito de ver o mundo. Meu conselho: <strong>se você é o melhor do lugar onde está, está no lugar errado.</strong> Cerque-se de gente melhor que você.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERIA ============ -->
+    <section id="galeria" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Galeria</p>
+          <h2>Aprendendo em movimento</h2>
+        </header>
+
+        <div class="galeria">
+          <figure class="video-card reveal">
+            <video controls preload="metadata" playsinline poster="img/treino-barra-poster.jpg">
+              <source src="video/treino-barra.mp4" type="video/mp4">
+              Seu navegador não suporta vídeo.
+            </video>
+            <figcaption>Treino de barra: calistenia é pura coordenação e força de impulsão.</figcaption>
+          </figure>
+
+          <figure class="foto reveal"><img src="img/corrida.jpg" alt="Pedro correndo ao ar livre com óculos esportivos espelhados" loading="lazy" width="684" height="912"><figcaption>Corrida ao ar livre</figcaption></figure>
+          <figure class="foto reveal"><img src="img/cachoeira.jpg" alt="Pedro sentado em uma pedra dentro de uma cachoeira" loading="lazy" width="684" height="912"><figcaption>Conexão com a natureza</figcaption></figure>
+          <figure class="foto reveal"><img src="img/academia.jpg" alt="Pedro na academia mostrando o braço" loading="lazy" width="513" height="912"><figcaption>Evolução na academia</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ METAS + CONTADOR ============ -->
+    <section id="metas" class="section">
+      <div class="container two-col">
+        <div class="reveal">
+          <p class="eyebrow">Interativo</p>
+          <h2>Minhas metas de aprendizado</h2>
+          <p class="sub">Marque o que já foi conquistado. O progresso fica salvo no seu navegador.</p>
+
+          <form id="meta-form" class="meta-form" autocomplete="off">
+            <label for="meta-input" class="sr-only">Nova meta</label>
+            <input id="meta-input" type="text" placeholder="Adicionar uma meta nova…" maxlength="80">
+            <button class="btn btn-primary" type="submit">Adicionar</button>
+          </form>
+
+          <ul id="metas-lista" class="metas-lista"></ul>
+          <div class="meta-progresso" aria-live="polite">
+            <div class="track"><div id="meta-barra" class="fill"></div></div>
+            <p id="meta-texto">0 de 0 concluídas</p>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="card-box">
+            <h3>⏱️ Contador de dias de treino</h3>
+            <p>Escolha o dia em que você começou a treinar para ver quantos dias de jornada já se passaram.</p>
+            <label for="data-inicio">Data de início</label>
+            <input id="data-inicio" type="date">
+            <p id="contador-resultado" class="contador-grande" aria-live="polite">Defina uma data</p>
+          </div>
+
+          <div class="card-box">
+            <h3>🧭 Qual área combina com você hoje?</h3>
+            <div id="quiz"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section id="contato" class="section section-alt">
+      <div class="container narrow">
+        <header class="section-head reveal">
+          <p class="eyebrow">Contato</p>
+          <h2>Bora trocar ideia?</h2>
+          <p class="sub">Quer ensinar alguma coisa ou aprender junto? Manda uma mensagem.</p>
+        </header>
+
+        <form id="contato-form" class="form reveal" novalidate>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" required minlength="2" autocomplete="name">
+            <small class="erro" id="erro-nome"></small>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" required autocomplete="email">
+            <small class="erro" id="erro-email"></small>
+          </div>
+          <div class="field">
+            <label for="msg">Mensagem</label>
+            <textarea id="msg" name="msg" rows="5" required minlength="10"></textarea>
+            <small class="erro" id="erro-msg"></small>
+          </div>
+          <button class="btn btn-primary" type="submit">Enviar mensagem</button>
+          <p id="form-status" class="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="ano"></span> Pedro Gabriel · Projeto final de Front-end (HTML, CSS e JavaScript)</p>
+      <a href="#topo">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
